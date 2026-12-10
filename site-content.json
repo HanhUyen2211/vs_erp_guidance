@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-11-02T14:50:17.941Z",
+  "updatedAt": "2026-12-10T10:41:22.621Z",
   "siteConfig": {
     "companyName": "ERP Guidance",
     "subtitle": "Hệ thống Hướng dẫn Sử dụng ERP",
@@ -296,6 +296,16 @@
       "category": "Hướng dẫn",
       "type": "pdf",
       "fileId": "16suFpXg-rmHrDVMqyG9LRfAQL5dWll9X",
+      "url": ""
+    },
+    {
+      "id": "hao-hut-trong-san-xuat",
+      "title": "HAO HỤT TRONG SẢN XUẤT",
+      "desc": "Hướng dẫn tính năng Planned Scrap (Hao hụt dự kiến)",
+      "sectionId": "references",
+      "category": "Quy trình",
+      "type": "pdf",
+      "fileId": "1ocYrpG-6WEgHsiyqv1OvMRgIGdmjM5n3",
       "url": ""
     }
   ],
