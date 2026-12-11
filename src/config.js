@@ -358,4 +358,22 @@ export const tabs = [
     pdf: "16TKjdI4amqAJib1PNhcpecwFkgz5jj3Y",
     video: "1Nn86HMpur8nnuHkSr8h4xC1R-fxe8KNV",
   },
+
+  // ─────────────────────────────────────────────
+  // 9. OTHER (có sub-tabs)
+  // ─────────────────────────────────────────────
+  {
+    id: "other",
+    label: "Other",
+    icon: "📁",
+    children: [
+      {
+        id: "scrap-plan",
+        label: "SCRAP PLAN",
+        description: "Hướng dẫn tính năng Planned Scrap (Hao hụt dự kiến)",
+        pdf: "1ocYrpG-6WEgHsiyqv1OvMRgIGdmjM5n3",
+        video: "",
+      },
+    ],
+  },
 ];
