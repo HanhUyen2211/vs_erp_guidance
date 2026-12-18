@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T22:22:57.479Z",
+  "updatedAt": "2026-12-18T22:23:32.748Z",
   "siteConfig": {
     "companyName": "ERP Guidance",
     "subtitle": "Hệ thống Hướng dẫn Sử dụng ERP",
@@ -326,8 +326,8 @@
       "id": "huong-dan-tra-cuu-tien-do",
       "title": "HƯỚNG DẪN TRA CỨU TIẾN ĐỘ",
       "desc": "Tra cứu tiến độ trên hệ thống SO, WO, PN",
-      "sectionId": "references",
-      "category": "Quy trình",
+      "sectionId": "operation-guides",
+      "category": "Hướng dẫn",
       "type": "pdf",
       "fileId": "1t4q7-zMs0czHEBbmswE4mNdulbHqcRfr",
       "url": ""
