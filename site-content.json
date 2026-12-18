@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-18T04:13:13.785Z",
+  "updatedAt": "2026-12-18T04:13:39.863Z",
   "siteConfig": {
     "companyName": "ERP Guidance",
     "subtitle": "Hệ thống Hướng dẫn Sử dụng ERP",
@@ -316,7 +316,7 @@
       "id": "huong-dan-xem-trang-thai-vat-tu-nvl",
       "title": "HƯỚNG DẪN XEM TRẠNG THÁI VẬT TƯ/ NVL",
       "desc": "Các xem trạng thái sẵn sàng của vật tư/ nvl cho sản xuất",
-      "sectionId": "rules-catalog",
+      "sectionId": "references",
       "category": "Quy định",
       "type": "pdf",
       "fileId": "1KsgKFYk7GWGq-hlqx255gBSFyKpiWCDO",
