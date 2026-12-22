@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-21T05:59:18.886Z",
+  "updatedAt": "2026-12-22T02:48:26.872Z",
   "siteConfig": {
     "companyName": "ERP Guidance",
     "subtitle": "Hệ thống Hướng dẫn Sử dụng ERP",
@@ -330,6 +330,16 @@
       "category": "Hướng dẫn",
       "type": "pdf",
       "fileId": "1t4q7-zMs0czHEBbmswE4mNdulbHqcRfr",
+      "url": ""
+    },
+    {
+      "id": "huong-dan-phan-quyen-khach-hang-phu-trach",
+      "title": "HƯỚNG DẪN PHÂN QUYỀN KHÁCH HÀNG PHỤ TRÁCH",
+      "desc": "Hướng dẫn phòng kinh doanh phân quyền khách hàng phụ trách để tổng hợp số liệu theo dõi doanh thu",
+      "sectionId": "operation-guides",
+      "category": "Hướng dẫn",
+      "type": "pdf",
+      "fileId": "1CkNbgDUIgfi-mik95LEBjmhlK_AZX4JE",
       "url": ""
     }
   ],
